@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jarvis AI - Your Personal AI Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-robot"></i>
+          <span>Jarvis AI</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Meet <span class="gradient-text">Jarvis AI</span>
+          </h1>
+          <p class="hero-subtitle">
+            Your intelligent personal assistant powered by cutting-edge AI
+            technology. Experience the future of human-computer interaction.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('demo')">
+              <i class="fas fa-play"></i>
+              Try Demo
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="scrollToSection('features')"
+            >
+              <i class="fas fa-info-circle"></i>
+              Learn More
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="ai-orb">
+            <div class="orb-core"></div>
+            <div class="orb-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+              <div class="ring ring-3"></div>
+            </div>
+            <div class="pulse-effect"></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Powerful Features</h2>
+          <p>Discover what makes Jarvis AI the ultimate personal assistant</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon">
+              <i class="fas fa-microphone"></i>
+            </div>
+            <h3>Voice Recognition</h3>
+            <p>
+              Advanced speech-to-text conversion with multi-language support for
+              seamless communication.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-icon">
+              <i class="fas fa-volume-up"></i>
+            </div>
+            <h3>Text-to-Speech</h3>
+            <p>
+              Natural voice output using Microsoft Edge TTS for human-like
+              responses.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3>AI Chatbot</h3>
+            <p>
+              Intelligent conversations powered by Groq and Cohere APIs for
+              contextual responses.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3>Real-time Search</h3>
+            <p>
+              Google search integration for up-to-date information and current
+              events.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>System Automation</h3>
+            <p>
+              Control system functions like volume, mute, and other computer
+              operations.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-icon">
+              <i class="fas fa-desktop"></i>
+            </div>
+            <h3>Application Control</h3>
+            <p>
+              Open and close applications and websites with simple voice
+              commands.
+            </p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+            <div class="feature-icon">
+              <i class="fas fa-image"></i>
+            </div>
+            <h3>Image Generation</h3>
+            <p>Create stunning images using OpenAI DALL-E integration.</p>
+          </div>
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="700">
+            <div class="feature-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Modern GUI</h3>
+            <p>
+              Beautiful PyQt5-based user interface for an intuitive user
+              experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive Demo</h2>
+          <p>Experience Jarvis AI in action</p>
+        </div>
+        <div class="demo-container">
+          <div class="demo-interface">
+            <div class="demo-header">
+              <div class="demo-status">
+                <div class="status-indicator active"></div>
+                <span>Jarvis AI Online</span>
+              </div>
+              <div class="demo-controls">
+                <button class="control-btn" id="voiceBtn">
+                  <i class="fas fa-microphone"></i>
+                </button>
+                <button class="control-btn" id="settingsBtn">
+                  <i class="fas fa-cog"></i>
+                </button>
+              </div>
+            </div>
+            <div class="demo-chat">
+              <div class="chat-messages" id="chatMessages">
+                <div class="message ai-message">
+                  <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                  </div>
+                  <div class="message-content">
+                    <p>
+                      Hello! I'm Jarvis AI, your personal assistant. How can I
+                      help you today?
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="chat-input">
+                <input
+                  type="text"
+                  id="messageInput"
+                  placeholder="Type your message or use voice command..."
+                />
+                <button id="sendBtn">
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="demo-features">
+            <h3>Try These Commands:</h3>
+            <div class="command-list">
+              <div class="command-item">
+                <span class="command">"What's the weather today?"</span>
+                <span class="command-desc"
+                  >Get real-time weather information</span
+                >
+              </div>
+              <div class="command-item">
+                <span class="command">"Open Chrome browser"</span>
+                <span class="command-desc">Launch applications</span>
+              </div>
+              <div class="command-item">
+                <span class="command">"Generate an image of a sunset"</span>
+                <span class="command-desc">Create AI-generated images</span>
+              </div>
+              <div class="command-item">
+                <span class="command">"Set volume to 50%"</span>
+                <span class="command-desc">Control system settings</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About Jarvis AI</h2>
+            <p>
+              Jarvis AI is a cutting-edge personal assistant that combines
+              multiple AI technologies to provide a seamless and intelligent
+              user experience. Built with Python and PyQt5, it offers voice
+              recognition, natural language processing, and system automation
+              capabilities.
+            </p>
+            <p>
+              The system integrates with powerful APIs including Groq, Cohere,
+              OpenAI DALL-E, and Microsoft Edge TTS to deliver human-like
+              interactions and real-time information.
+            </p>
+            <div class="tech-stack">
+              <h3>Technology Stack:</h3>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">PyQt5</span>
+                <span class="tech-tag">Groq API</span>
+                <span class="tech-tag">Cohere API</span>
+                <span class="tech-tag">OpenAI DALL-E</span>
+                <span class="tech-tag">Edge TTS</span>
+                <span class="tech-tag">Speech Recognition</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual">
+            <div class="code-window">
+              <div class="code-header">
+                <div class="code-buttons">
+                  <span class="code-btn red"></span>
+                  <span class="code-btn yellow"></span>
+                  <span class="code-btn green"></span>
+                </div>
+                <span class="code-title">jarvis_ai.py</span>
+              </div>
+              <div class="code-content">
+                <pre><code>class JarvisAI:
+    def __init__(self):
+        self.voice_engine = EdgeTTS()
+        self.ai_chat = GroqAPI()
+        self.speech_rec = SpeechRecognition()
+    
+    def process_command(self, command):
+        # AI-powered response generation
+        response = self.ai_chat.generate(command)
+        self.speak(response)
+        
+    def speak(self, text):
+        # Natural text-to-speech
+        self.voice_engine.speak(text)</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <i class="fas fa-robot"></i>
+              <span>Jarvis AI</span>
+            </div>
+            <p>Your intelligent personal assistant for the modern world.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Features</h4>
+            <ul>
+              <li><a href="#features">Voice Recognition</a></li>
+              <li><a href="#features">AI Chatbot</a></li>
+              <li><a href="#features">System Control</a></li>
+              <li><a href="#features">Image Generation</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Connect</h4>
+            <p>If you want a JARVIS AI, please contect us via whatsapp</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="https://wa.me/916267607029"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="https://www.instagram.com"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://www.linkedin.com"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="https://www.facebook.com"
+                ><i class="fab fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            Designed and Developed by Vicky Narvare &copy; 2025 Jarvis AI. All
+            rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
